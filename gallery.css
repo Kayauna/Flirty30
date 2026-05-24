@@ -62,15 +62,25 @@ h1 {
 }
 
 .slideshow {
+
     width: 100%;
+
     overflow: hidden;
+
+    position: relative;
+
 }
 
 .slide-track {
+
     display: flex;
+
     gap: 20px;
 
+    width: max-content;
+
     animation: scroll 20s linear infinite;
+
 }
 
 .slide-track img {
